@@ -1,0 +1,104 @@
+@font-face {
+  font-family: 'myFont'; /* Имя шрифта */
+  src: url('font.ttf') format('ttf'); /* Указываем файлы и их форматы */
+}
+
+*{
+    color: aliceblue;
+    font-family: 'myFont', Arial, Helvetica, sans-serif;
+    margin: auto;
+    padding: auto;
+}
+body{
+    margin: auto;
+    padding: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.headimg{
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+}
+
+.tenb{
+    background-color: #0000007c;
+    width: 100vw;
+    height: 100vh;
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 4vw;
+    font-weight: 900;
+}
+
+.aist{
+    width: 19vw;
+    border-radius: 2vw;
+    border: black;
+}
+
+.cont{
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+}
+
+.podcont{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+svg{
+    margin-top: 5vw;
+    margin-bottom: 5vw;
+    width: 10.5vw;
+    height: auto;
+}
+.risvg{
+    margin-left: -15vw;
+}
+.lesvg{
+    margin-right: 4.7vw;
+}
+
+h1{
+    color: black;
+    font-size: 2vw;
+    max-width: 46vw;
+    
+}
+
+.aisth1{
+    margin-left: -5vw;
+}
+.fph1{
+    margin-left: 0vw;
+}
+
+.fp{
+    width: 19vw;
+    border-radius: 2vw;
+    border: black;
+    margin-left: -3vw;
+}
+
+.end{
+    max-width: 80vw;
+    text-align: center;
+}
+
+button{
+    margin-top: 1vw;
+    border: none;
+    width: 20vw;
+    height: 5vw;
+    border-radius: 1vw;
+    background-color: rgb(0, 222, 230);
+    font-size: 1.5vw;
+}

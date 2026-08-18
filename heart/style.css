@@ -1,0 +1,111 @@
+body{
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+h1{
+    color: rgb(199, 138, 255);
+    font-family: "Brush Script MT", "Lucida Handwriting", cursive;
+    font-weight: 100;
+    position: absolute;
+}
+
+
+
+
+.bbb{
+    width: 50vw;
+    height: 50vh;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.s0{
+    margin-top: -6vh;
+    margin-left: 8vw;
+}
+.s1{
+    margin-top: -17vh;
+    margin-left: 16vw;
+}
+.s2{
+    margin-top: -6vh;
+    margin-left: 24vw;
+}
+.s3{
+    margin-left: 29vw;
+}
+.s19{
+    margin-top: -6vh;
+    margin-left: -8vw;
+}
+.s18{
+    margin-top: -17vh;
+    margin-left: -16vw;
+}
+.s17{
+    margin-top: -6vh;
+    margin-left: -24vw;
+}
+.s16{
+    margin-left: -29vw;
+}
+.s4{
+    margin-top: 13vh;
+    margin-left: 27vw;
+}
+.s15{
+    margin-top: 13vh;
+    margin-left: -27vw;
+}
+.s5{
+    margin-top: 22vh;
+    margin-left: 22vw;
+}
+.s14{
+    margin-top: 22vh;
+    margin-left: -22vw;
+}
+
+.s6{
+    margin-top: 32vh;
+    margin-left: 17vw;
+}
+.s13{
+    margin-top: 32vh;
+    margin-left: -17vw;
+}
+.s7{
+    margin-top: 43vh;
+    margin-left: 12vw;
+}
+.s12{
+    margin-top: 43vh;
+    margin-left: -12vw;
+}
+.s8{
+    margin-top: 54vh;
+    margin-left: 9vw;
+}
+.s11{
+    margin-top: 54vh;
+    margin-left: -9vw;
+}
+
+.s9{
+    margin-top: 65vh;
+}
+.s10{
+    margin-top: 75vh;
+}
+
+
+
+
+
